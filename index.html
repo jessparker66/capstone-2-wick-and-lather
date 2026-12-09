@@ -1,108 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wick & Lather | Handmade Candles & Soaps</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wick & Lather | Handmade Candles & Soaps</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            sky1: '#82D1F1',
+            sky2: '#ACE7F8',
+            sky3: '#CBF3F9',
+            blue1: '#5DBAE8',
+            bluedeep: '#1E6F9F',
+            cream1: '#FFFED1',
+            cream2: '#F9E9B9'
+          }
+        }
+      }
+    }
+  </script>
 </head>
-<body class="bg-stone-50 text-stone-800">
+<body class="bg-sky3 text-slate-800 dark:bg-slate-900 dark:text-slate-100">
 
-    <!-- HEADER + NAV -->
-    <header class="bg-white shadow-sm sticky top-0 z-10">
-        <nav class="max-w-5xl mx-auto flex items-center justify-between p-4">
-        <span class="text-xl font-bold text-amber-700">Wick &amp; Lather</span>
-        <div class="flex gap-4 text-sm font-semibold">
-            <a href="#products" class="hover:text-amber-700">Products</a>
-            <a href="#hours" class="hover:text-amber-700">Hours</a>
-            <a href="#location" class="hover:text-amber-700">Location</a>
-            <a href="#chat" class="hover:text-amber-700">Ask us</a>
-        </div>
-        </nav>
-    </header>
+  <!-- HEADER + NAV -->
+  <header class="bg-white dark:bg-slate-800 shadow-sm sticky top-0 z-10">
+    <nav class="max-w-5xl mx-auto flex items-center justify-between p-4">
+      <span class="text-xl font-bold text-bluedeep dark:text-sky1">Wick &amp; Lather</span>
+      <div class="flex items-center gap-4 text-sm font-semibold">
+        <a href="#products" class="hover:text-blue1">Products</a>
+        <a href="#hours" class="hover:text-blue1">Hours</a>
+        <a href="#location" class="hover:text-blue1">Location</a>
+        <a href="#chat" class="hover:text-blue1">Ask us</a>
+        <button id="theme-toggle" class="border border-blue1 text-bluedeep dark:text-sky1 rounded-full px-3 py-1 hover:bg-sky3 dark:hover:bg-slate-700">🌙</button>
+      </div>
+    </nav>
+  </header>
 
-    <main class="max-w-5xl mx-auto p-4">
+  <main class="max-w-5xl mx-auto p-4">
 
-    <!-- HERO (Part 2) -->
-    <section id="hero" class="py-20 text-center">
-    <h1 class="text-5xl font-bold text-amber-800 mb-4">Wick &amp; Lather</h1>
-    <p class="text-lg text-stone-600 max-w-xl mx-auto mb-8">
-        Hand-poured candles and homemade soap, made locally. Cozy, natural, scents made to make you and your home feel refreshed and warm.
-    </p>
-    <a href="#products" class="inline-block bg-amber-700 text-white font-semibold px-6 py-3 rounded-lg hover:bg-amber-800">
-    Shop our scents
-    </a>
-</section>
+    <!-- HERO -->
+    <section id="hero" class="my-6 rounded-2xl bg-gradient-to-br from-sky2 via-sky3 to-cream1 dark:from-slate-800 dark:via-slate-800 dark:to-slate-700 py-20 px-6 text-center">
+      <h1 class="text-5xl font-bold text-bluedeep dark:text-sky1 mb-4">Wick &amp; Lather</h1>
+      <p class="text-lg text-slate-700 dark:text-slate-200 max-w-xl mx-auto mb-8">
+        Hand-poured candles and homemade soap, made locally. Cozy, natural scents made to make you and your home feel refreshed and warm.
+      </p>
+      <a href="#products" class="inline-block bg-bluedeep text-white font-semibold px-6 py-3 rounded-lg hover:bg-[#164e6b]">
+        Shop our scents
+      </a>
+    </section>
 
-    <!-- PRODUCTS (Part 3) -->
-<section id="products" class="py-12">
-    <h2 class="text-2xl font-bold mb-6">Our Products</h2>
-    <div id="product-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
-</section>
+    <!-- PRODUCTS -->
+    <section id="products" class="py-12">
+      <h2 class="text-2xl font-bold mb-6 text-bluedeep dark:text-sky1">Our Products</h2>
+      <div id="product-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </section>
 
-    <!-- HOURS & LOCATION (Part 4) -->
+    <!-- HOURS & LOCATION -->
     <section id="hours" class="py-12">
-<h2 class="text-2xl font-bold mb-6">Hours &amp; Location</h2>
-<div class="grid gap-6 md:grid-cols-2">
+      <h2 class="text-2xl font-bold mb-6 text-bluedeep dark:text-sky1">Hours &amp; Location</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="bg-white dark:bg-slate-800 rounded-xl shadow p-6">
+          <h3 class="text-lg font-semibold mb-3">Hours</h3>
+          <ul class="space-y-1 text-slate-600 dark:text-slate-300">
+            <li>Monday – Friday: 10 AM – 7 PM</li>
+            <li>Saturday: 9 AM – 8 PM</li>
+            <li>Sunday: 11 AM – 5 PM</li>
+          </ul>
+        </div>
+        <div id="location" class="bg-white dark:bg-slate-800 rounded-xl shadow p-6">
+          <h3 class="text-lg font-semibold mb-3">Visit us</h3>
+          <p class="text-slate-600 dark:text-slate-300">118 Main Street<br>Clayton, NC 27520</p>
+          <p class="text-slate-600 dark:text-slate-300 mt-3">
+            (919) 555-0142<br>
+            hello@wickandlather.com
+          </p>
+        </div>
+      </div>
+    </section>
 
-    <!-- Hours -->
-    <div class="bg-white rounded-xl shadow p-6">
-        <h3 class="text-lg font-semibold mb-3">🕒 Hours</h3>
-        <ul class="space-y-1 text-stone-600">
-        <li>Monday – Friday: 10 AM – 7 PM</li>
-        <li>Saturday: 9 AM – 8 PM</li>
-        <li>Sunday: 11 AM – 5 PM</li>
-    </ul>
-    </div>
-
-    <!-- Location -->
-    <div id="location" class="bg-white rounded-xl shadow p-6">
-        <h3 class="text-lg font-semibold mb-3">📍 Visit us</h3>
-        <p class="text-stone-600">118 Main Street<br>Clayton, NC 27520</p>
-        <p class="text-stone-600 mt-3">
-        (919) 555-0142<br>
-        hello@wickandlather.com
-        </p>
-    </div>
-
-    </div>
-</section>
-
-    <!-- CHAT (Part 5) -->
+    <!-- CHAT -->
     <section id="chat" class="py-12">
-  <h2 class="text-2xl font-bold mb-6">Ask Wick &amp; Lather</h2>
-  <p class="text-stone-600 mb-4">Our shop assistant can help with products, prices, hours and location.</p>
+      <h2 class="text-2xl font-bold mb-6 text-bluedeep dark:text-sky1">Ask Wick &amp; Lather</h2>
+      <p class="text-slate-600 dark:text-slate-300 mb-4">Our shop assistant can help with products, prices, hours and location.</p>
 
-  <div class="bg-white rounded-xl shadow p-6 max-w-2xl">
-    <!-- where the conversation shows -->
-    <div id="chat-window" class="space-y-3 mb-4 min-h-24"></div>
+      <div class="bg-white dark:bg-slate-800 rounded-xl shadow p-6 max-w-2xl">
+        <div id="chat-window" class="space-y-3 mb-4 min-h-24"></div>
+        <p id="chat-status" class="text-sm italic text-slate-500 dark:text-slate-400 mb-2"></p>
 
-    <!-- the loading / error line -->
-    <p id="chat-status" class="text-sm italic text-stone-500 mb-2"></p>
+        <div id="quick-questions" class="flex flex-wrap gap-2 mb-3">
+          <button class="quick-btn text-sm border border-blue1 text-bluedeep dark:text-sky1 rounded-full px-3 py-1 hover:bg-sky3 dark:hover:bg-slate-700">What are your hours?</button>
+          <button class="quick-btn text-sm border border-blue1 text-bluedeep dark:text-sky1 rounded-full px-3 py-1 hover:bg-sky3 dark:hover:bg-slate-700">Where are you located?</button>
+          <button class="quick-btn text-sm border border-blue1 text-bluedeep dark:text-sky1 rounded-full px-3 py-1 hover:bg-sky3 dark:hover:bg-slate-700">What's your best-selling candle?</button>
+        </div>
 
-    <!-- the input row -->
-<div id="quick-questions" class="flex flex-wrap gap-2 mb-3">
-    <button class="quick-btn text-sm border border-amber-700 text-amber-700 rounded-full px-3 py-1 hover:bg-amber-100">What are your hours?</button>
-    <button class="quick-btn text-sm border border-amber-700 text-amber-700 rounded-full px-3 py-1 hover:bg-amber-100">Where are you located?</button>
-    <button class="quick-btn text-sm border border-amber-700 text-amber-700 rounded-full px-3 py-1 hover:bg-amber-100">What's your best-selling candle?</button>
-</div>
-    <div class="flex gap-2">
-        <label for="chat-input" class="sr-only">Your question</label>
-        <input id="chat-input" class="flex-1 border border-stone-300 rounded-lg px-3 py-2" placeholder="Ask about our candles...">
-        <button id="chat-send" class="bg-amber-700 text-white font-semibold px-5 py-2 rounded-lg hover:bg-amber-800">Send</button>
+        <div class="flex gap-2">
+          <label for="chat-input" class="sr-only">Your question</label>
+          <input id="chat-input" class="flex-1 border border-slate-300 dark:border-slate-600 dark:bg-slate-700 rounded-lg px-3 py-2" placeholder="Ask about our candles...">
+          <button id="chat-send" class="bg-bluedeep text-white font-semibold px-5 py-2 rounded-lg hover:bg-[#164e6b]">Send</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-white dark:bg-slate-800 border-t dark:border-slate-700 mt-8">
+    <div class="max-w-5xl mx-auto p-4 text-sm text-slate-500 dark:text-slate-400 text-center">
+      © 2026 Wick &amp; Lather · Clayton, NC
     </div>
-</div>
-</section>
+  </footer>
 
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-white border-t mt-8">
-    <div class="max-w-5xl mx-auto p-4 text-sm text-stone-500 text-center">
-        © 2026 Wick &amp; Lather · Clayton, NC
-    </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

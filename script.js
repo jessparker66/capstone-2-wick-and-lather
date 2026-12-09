@@ -44,25 +44,20 @@ const productGrid = document.getElementById("product-grid");
 function showProducts() {
   products.forEach(function (product) {
     const card = document.createElement("div");
-    card.className = "bg-white rounded-xl shadow p-6 text-center";
-
-    const badge = document.createElement("div");
-    badge.className = "text-4xl mb-3";
-    badge.textContent = product.badge;
+    card.className = "bg-white dark:bg-slate-800 rounded-xl shadow p-6 text-center";
 
     const name = document.createElement("h3");
     name.className = "text-lg font-semibold";
     name.textContent = product.name;
 
     const description = document.createElement("p");
-    description.className = "text-sm text-stone-500 my-2";
+    description.className = "text-sm text-slate-500 dark:text-slate-400 my-2";
     description.textContent = product.description;
 
     const price = document.createElement("p");
-    price.className = "text-amber-700 font-bold";
+    price.className = "text-bluedeep dark:text-sky1 font-bold";
     price.textContent = "$" + product.price.toFixed(2);
 
-    card.appendChild(badge);
     card.appendChild(name);
     card.appendChild(description);
     card.appendChild(price);
@@ -84,10 +79,10 @@ function addMessage(who, text) {
 
   if (who === "you") {
     row.className = "text-right";
-    bubble.className = "inline-block bg-amber-100 rounded-lg px-3 py-2";
+    bubble.className = "inline-block bg-sky2 text-slate-800 rounded-lg px-3 py-2";
   } else {
     row.className = "text-left";
-    bubble.className = "inline-block bg-stone-100 rounded-lg px-3 py-2";
+    bubble.className = "inline-block bg-slate-100 dark:bg-slate-700 dark:text-slate-100 rounded-lg px-3 py-2";
   }
 
   row.appendChild(bubble);
@@ -141,3 +136,30 @@ quickButtons.forEach(function (button) {
     sendChat();
   });
 });
+
+const themeToggle = document.getElementById("theme-toggle");
+
+function setTheme(mode) {
+  if (mode === "dark") {
+    document.documentElement.classList.add("dark");
+    themeToggle.textContent = "☀️";
+  } else {
+    document.documentElement.classList.remove("dark");
+    themeToggle.textContent = "🌙";
+  }
+}
+
+themeToggle.addEventListener("click", function () {
+  if (document.documentElement.classList.contains("dark")) {
+    setTheme("light");
+    localStorage.setItem("theme", "light");
+  } else {
+    setTheme("dark");
+    localStorage.setItem("theme", "dark");
+  }
+});
+
+// remember the choice after a refresh
+if (localStorage.getItem("theme") === "dark") {
+  setTheme("dark");
+}
