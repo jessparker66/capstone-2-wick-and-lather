@@ -127,3 +127,17 @@ async function sendChat() {
 }
 
 chatSend.addEventListener("click", sendChat);
+chatInput.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    sendChat();
+  }
+});
+
+const quickButtons = document.querySelectorAll(".quick-btn");
+
+quickButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    chatInput.value = button.textContent;
+    sendChat();
+  });
+});
