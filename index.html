@@ -35,19 +35,59 @@
 </section>
 
     <!-- PRODUCTS (Part 3) -->
-    <section id="products" class="py-12">
-        <h2 class="text-2xl font-bold mb-6">Our Products</h2>
-    </section>
+<section id="products" class="py-12">
+    <h2 class="text-2xl font-bold mb-6">Our Products</h2>
+    <div id="product-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+</section>
 
     <!-- HOURS & LOCATION (Part 4) -->
     <section id="hours" class="py-12">
-        <h2 class="text-2xl font-bold mb-6">Hours &amp; Location</h2>
-    </section>
+<h2 class="text-2xl font-bold mb-6">Hours &amp; Location</h2>
+<div class="grid gap-6 md:grid-cols-2">
+
+    <!-- Hours -->
+    <div class="bg-white rounded-xl shadow p-6">
+        <h3 class="text-lg font-semibold mb-3">🕒 Hours</h3>
+        <ul class="space-y-1 text-stone-600">
+        <li>Monday – Friday: 10 AM – 7 PM</li>
+        <li>Saturday: 9 AM – 8 PM</li>
+        <li>Sunday: 11 AM – 5 PM</li>
+    </ul>
+    </div>
+
+    <!-- Location -->
+    <div id="location" class="bg-white rounded-xl shadow p-6">
+        <h3 class="text-lg font-semibold mb-3">📍 Visit us</h3>
+        <p class="text-stone-600">118 Main Street<br>Clayton, NC 27520</p>
+        <p class="text-stone-600 mt-3">
+        (919) 555-0142<br>
+        hello@wickandlather.com
+        </p>
+    </div>
+
+    </div>
+</section>
 
     <!-- CHAT (Part 5) -->
     <section id="chat" class="py-12">
-        <h2 class="text-2xl font-bold mb-6">Ask Wick &amp; Lather</h2>
-    </section>
+  <h2 class="text-2xl font-bold mb-6">Ask Wick &amp; Lather</h2>
+  <p class="text-stone-600 mb-4">Our shop assistant can help with products, prices, hours and location.</p>
+
+  <div class="bg-white rounded-xl shadow p-6 max-w-2xl">
+    <!-- where the conversation shows -->
+    <div id="chat-window" class="space-y-3 mb-4 min-h-24"></div>
+
+    <!-- the loading / error line -->
+    <p id="chat-status" class="text-sm italic text-stone-500 mb-2"></p>
+
+    <!-- the input row -->
+    <div class="flex gap-2">
+        <label for="chat-input" class="sr-only">Your question</label>
+        <input id="chat-input" class="flex-1 border border-stone-300 rounded-lg px-3 py-2" placeholder="Ask about our candles...">
+        <button id="chat-send" class="bg-amber-700 text-white font-semibold px-5 py-2 rounded-lg hover:bg-amber-800">Send</button>
+    </div>
+</div>
+</section>
 
     </main>
 
