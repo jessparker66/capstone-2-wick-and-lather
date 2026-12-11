@@ -7,7 +7,7 @@ Wick & Lather sells hand-poured candles and small-batch soaps in Clayton, NC.
 
 ## Links
 - Live site: https://jessparker66.github.io/capstone-2-wick-and-lather/
-- GitHub repo: https://github.com/jessparker66/wick-and-lather
+- GitHub repo: https://github.com/jessparker66/capstone-2-wick-and-lather
 - Proxy (Render): https://proxy-key-fl7f.onrender.com
 
 ## How proxy-key is used
