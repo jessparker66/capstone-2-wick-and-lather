@@ -11,7 +11,7 @@ PRODUCTS:
 - Cucumber Melon & Turmeric Soap — $9.00
 - Citrus Grove Wax Melts — $12.00
 - Gift Set (one candle, two soaps, a linen bag) — $38.00
-- Seasonal Scent (this month: spiced cranberry) — $26.00
+- Seasonal Scent (this month: spiced cranberry candles) — $26.00
 
 HOURS:
 - Monday to Friday: 10 AM to 7 PM
