@@ -30,21 +30,26 @@ RULES:
 - Keep answers short and warm, two or three sentences.`;
 
 const products = [
-  { name: "Vanilla Bourbon Candle", description: "Warm, sweet, 40-hour burn.", price: 24.00, badge: "🕯️" },
-  { name: "Ocean Gardenia Candle", description: "Fresh florals with a sea-breeze finish, 40-hour burn.", price: 24.00, badge: "🌊" },
-  { name: "Lavender Oatmeal Soap", description: "Gentle and soothing, cold-process, handmade.", price: 9.00, badge: "🧼" },
-  { name: "Cucumber Melon & Turmeric Soap", description: "Brightening and fresh, cold-process, handmade.", price: 9.00, badge: "🥒" },
-  { name: "Citrus Grove Wax Melts", description: "A pack of six for your warmer.", price: 12.00, badge: "🍊" },
-  { name: "Gift Set", description: "One candle, two soaps, a linen bag.", price: 38.00, badge: "🎁" },
-  { name: "Seasonal Scent", description: "This month: spiced cranberry.", price: 26.00, badge: "❄️" }
+  { name: "Vanilla Bourbon Candle", description: "Warm, sweet, 40-hour burn.", price: 24.00, image: "images/vanbo_candle.png" },
+  { name: "Ocean Gardenia Candle", description: "Fresh florals with a sea-breeze finish, 40-hour burn.", price: 24.00, image: "images/oceangar_candle.png" },
+  { name: "Lavender Oatmeal Soap", description: "Gentle and soothing, cold-process, handmade.", price: 9.00, image: "images/lavoat_soap.png" },
+  { name: "Cucumber Melon & Turmeric Soap", description: "Brightening and fresh, cold-process, handmade.", price: 9.00, image: "images/cmt_soap.png" },
+  { name: "Citrus Grove Wax Melts", description: "A pack of six for your warmer.", price: 12.00, image: "images/waxmelts.png" },
+  { name: "Gift Set", description: "One candle, two soaps, a linen bag.", price: 38.00, image: "images/giftset.png" },
+  { name: "Seasonal Scent", description: "This month: spiced cranberry.", price: 26.00, image: "images/seasonalscent.png" }
 ];
 
 const productGrid = document.getElementById("product-grid");
 
 function showProducts() {
-  products.forEach(function (product) {
+    products.forEach(function (product) {
     const card = document.createElement("div");
     card.className = "bg-white dark:bg-slate-800 rounded-xl shadow p-6 text-center";
+
+    const image = document.createElement("img");
+    image.src = product.image;
+    image.alt = product.name;
+    image.className = "w-full h-48 object-cover rounded-lg mb-4";
 
     const name = document.createElement("h3");
     name.className = "text-lg font-semibold";
@@ -58,6 +63,7 @@ function showProducts() {
     price.className = "text-bluedeep dark:text-sky1 font-bold";
     price.textContent = "$" + product.price.toFixed(2);
 
+    card.appendChild(image);
     card.appendChild(name);
     card.appendChild(description);
     card.appendChild(price);
