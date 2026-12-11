@@ -6,7 +6,7 @@ A single-page storefront for Wick & Lather, a handmade candle and soap shop, wit
 Wick & Lather sells hand-poured candles and small-batch soaps in Clayton, NC.
 
 ## Links
-- Live site: https://jessparker66.github.io/wick-and-lather/
+- Live site: https://jessparker66.github.io/capstone-2-wick-and-lather/
 - GitHub repo: https://github.com/jessparker66/wick-and-lather
 - Proxy (Render): https://proxy-key-fl7f.onrender.com
 
